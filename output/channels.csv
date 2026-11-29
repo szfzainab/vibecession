@@ -1,0 +1,7 @@
+model,train_R2,gap_2022_2026,gap_2026,rmse_2021_2026,share_of_gap_closed_pct
+Fundamentals only,0.656,-29.173,-40.704,30.253,0.0
++ grocery & gas salience,0.676,-28.187,-40.486,29.42,3.378
++ inflation expectations,0.685,-28.19,-37.435,28.628,3.369
++ memory: 3-year price rise,0.641,-31.883,-41.504,31.836,-9.29
++ memory: fading reference price,0.714,-33.866,-44.24,32.875,-16.087
++ all psychological channels,0.732,-31.496,-44.506,30.745,-7.962
